@@ -14,6 +14,7 @@ test("Login Test",async({page})=>{
     await page.locator("//a[normalize-space()='Logout']").click();
     await expect(page).toHaveURL("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
 
+    expect(100).toBe(100);
 
 
 
